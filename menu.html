@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tobi's Pastry Store Menu</title>
+    <link rel="stylesheet" href="styles.css">
+    <!--Internal style block-->
+    <style>
+        .cost-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-block: 1rem 2rem;
+        }
+
+        .cost-table caption {
+            text-align: left;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .cost-table thead th {
+            background: linear-gradient(90deg, #ffdde2 0%, #ffd3dd 100%);
+            border-bottom: 1px solid #df9dad;
+            text-align: left;
+            padding: 0.5rem;
+        }
+
+        .cost-table tbody td {
+            padding: 0.55rem 0.65rem;
+            border-bottom: 1px solid #efdbe2;
+        }
+
+        .cost-table tbody tr:hover {
+            background: #fe9cb4;
+            transition: background 180ms ease-in-out;
+            /* transition #1 */
+        }
+
+        .category-header {
+            margin-top: 1rem;
+            margin-bottom: 0.6rem;
+            border-left: 2px solid #e18ca0;
+            padding-left: 0.6rem;
+        }
+
+        .menu-cards {
+            display: flex;
+            /* Flexbox */
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .menu-card {
+            flex: 1 1 360px;
+            border: 1px solid #ffe4ee;
+            border-radius: 10px;
+            padding: 0.65rem;
+            background: #ffffff;
+            transition: transform 360ms ease, box-shadow 360ms ease;
+            /* transition #2 */
+        }
+
+        .menu-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .menu-card h3 {
+            margin: 0.25rem 0 0.15rem;
+        }
+
+        .menu-card p {
+            margin: 0;
+            font-size: 0.75rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header" id="top">
+        <div class="header-container">
+            <h1 class="site-title">Welcome to Tobi's Pastry Shop</h1>
+            <h4 class="site-tagline">"Where the treats are so yummy and sweet, they sweep you off your feet."</h4>
+
+            <nav class="primary-nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-home-link" href="index.html">Home</a></li>
+                    <li class="nav-item">
+                        <details class="nav-details">
+                            <summary class="nav-summary">Category Menu</summary>
+                            <ul class="nav-submenu">
+                                <li><a class="nav-sublink" href="menu.html#cakes">Cakes</a></li>
+                                <li><a class="nav-sublink" href="menu.html#pastries">Pastries</a></li>
+                                <li><a class="nav-sublink" href="menu.html#drinks">Drinks</a></li>
+                                <li><a class="nav-sublink" href="menu.html#specials">Specials</a></li>
+                            </ul>
+                        </details>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="order.html">Order/Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content" class="main-menu">
+        <section class="container">
+            <p class="sub-section"><strong>Short and sweet options for my sweet-toothed friends!</strong></p>
+            <!--Cost Table-->
+            <table class="cost-table">
+                <caption>Per Product or Cut</caption>
+                <thead>
+                    <th scope="col">Product</th>
+                    <th scope="col">SZ</th>
+                    <th scope="col">Cost</th>
+                    <th scope="col">Cals (est.)</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Strawberry Cake</td>
+                        <td>Piece</td>
+                        <td>$5.50</td>
+                        <td>480</td>
+                    </tr>
+                    <tr>
+                        <td>Butter Croissant</td>
+                        <td>One</td>
+                        <td>$3.00</td>
+                        <td>225</td>
+                    </tr>
+                    <tr>
+                        <td>Oatmeal Raisin Cookie</td>
+                        <td>One</td>
+                        <td>$2.00</td>
+                        <td>175</td>
+                    </tr>
+                    <tr>
+                        <td>Green Matcha Latte</td>
+                        <td>16 oz</td>
+                        <td>$6.50</td>
+                        <td>150</td>
+                    </tr>
+                    <tr>
+                        <td>Seasonal Pop Tart</td>
+                        <td>Small</td>
+                        <td>$3.25</td>
+                        <td>275</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><strong>Cost may vary by batch or weight.</strong></p>
+            <!-- Cakes -->
+            <h2 id="cakes" class="category-header">Cakes</h2>
+            <div class="menu-cards">
+                <article class="menu-card">
+                    <h3>Strawberry Shortcake</h3>
+                    <p>Fresh berries, whipped cream, soft vanilla sponge.</p>
+                </article>
+                <article class="menu-card">
+                    <h3>Carrot Cake</h3>
+                    <p>Light pecan and raisin layers with butterscotch cream.</p>
+                </article>
+            </div>
+
+            <!-- Pastries -->
+            <h2 id="pastries" class="category-header">Pastries</h2>
+            <div class="menu-cards">
+                <article class="menu-card">
+                    <h3>Butter Croissant</h3>
+                    <p>Flaky, buttery roll—perfect with coffee.</p>
+                </article>
+                <article class="menu-card">
+                    <h3>Cinnamon Apple Danish</h3>
+                    <p>Sweet cinnamon apple filling with a light frosting glaze.</p>
+                </article>
+            </div>
+
+            <!-- Drinks -->
+            <h2 id="drinks" class="category-header">Drinks</h2>
+            <div class="menu-cards">
+                <article class="menu-card">
+                    <h3>Matcha Latte</h3>
+                    <p>Creamy, earthy, lightly sweetened—cold or hot.</p>
+                </article>
+                <article class="menu-card">
+                    <h3>Pumpkin Spice Cold Brew</h3>
+                    <p>Pumpkin spice brew with a touch of vanilla.</p>
+                </article>
+            </div>
+
+            <!-- Specials -->
+            <h2 class="category-header">Season Specials</h2>
+            <div class="menu-cards">
+                <article class="menu-card">
+                    <h3>Mango Tart (Summer)</h3>
+                    <p>Sweet tart with ripe mango and flaky crust.</p>
+                </article>
+                <article class="menu-card">
+                    <h3>Pumpkin Spice Loaf (Autumn)</h3>
+                    <p>Warm spices, moist crumb, syrup drizzle.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <!--Footer-->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <section class="about-footer">
+                <h3 class="footer-title">Visit Us</h3>
+                <address>
+                    2595 Baker Street, Sweetville Plaza, Brooklyn NY <br>
+                    Open daily 7am-7pm
+                </address>
+                <p>
+                    <a class="footer-sublink" href="tel:+15556667777">Call Us</a><br>
+                    <a class="footer-sublink" href="mailto:welcome@tobispastry.com">welcome@tobispastry.com</a>
+                </p>
+            </section>
+            <!--Newsletter form for updates -->
+            <section class="footer-newsletter">
+                <h3 id="newsletter-header" class="footer-title">Join our Newsletter for updates</h3>
+                <form class="newsletter-frm" action="#" method="post">
+                    <label for="newsletter-email">Email address</label>
+                    <input type="email" name="email" id="newsletter-email" placeholder="fake@example.com" required />
+                    <button class="btn-primary" type="submit">Subscribe</button>
+                </form>
+            </section>
+            <section class="footer-links">
+                <h3 class="footer-title">Quick links</h3>
+                <ul class="footer-nav">
+                    <li><a class="footer-sublink" href="index.html">Home</a></li>
+                    <li><a class="footer-sublink" href="menu.html">Menu</a></li>
+                    <li><a class="footer-sublink" href="order.html">Order/Contact</a></li>
+                    <li><a class="footer-sublink" href="#top">Back to Top</a></li>
+                </ul>
+            </section>
+        </div>
+        <div class="footer-bottom-container">
+            <p>&copy; 2025 Tobi's Pastry Store. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+.frm-row, .newsletter-frm {
+    background: white;
+    padding: 30px;
+    padding-left: 30px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+#quote-frm-title, .sub-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+label {
+    display: block;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+input,
+select,
+textarea,
+button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+button {
+    background: #c2185b;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ad1457;
+}
+
+.frm-menu-relink {
+    text-decoration: none;
+    color: black;
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tobi's Pastry Store - Order/Contact Form</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="order.css">
+</head>
+
+<body>
+    <header class="site-header" id="top">
+        <div class="header-container">
+            <h1 class="site-title">Welcome to Tobi's Pastry Shop</h1>
+            <h4 class="site-tagline">"Where the treats are so yummy and sweet, they sweep you off your feet."</h4>
+
+            <nav class="primary-nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-home-link" href="index.html">Home</a></li>
+                    <li class="nav-item">
+                        <details class="nav-details">
+                            <summary class="nav-summary">Category Menu</summary>
+                            <ul class="nav-submenu">
+                                <li><a class="nav-sublink" href="menu.html#cakes">Cakes</a></li>
+                                <li><a class="nav-sublink" href="menu.html#pastries">Pastries</a></li>
+                                <li><a class="nav-sublink" href="menu.html#drinks">Drinks</a></li>
+                                <li><a class="nav-sublink" href="menu.html#specials">Specials</a></li>
+                            </ul>
+                        </details>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="order.html">Order/Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content" class="main-order">
+        <section class="order-container">
+            <!--Quote / Contact Form-->
+            <section class="section-order-frm">
+                <h2 id="quote-frm-title">Book a Quote today!</h2>
+                <p class="sub-section">Tell us what you want and when you want it by!</p>
+                <form class="contact-form" action="#" method="post">
+                    <!--Contact Group-->
+                    <div class="frm-row">
+                        <div class="frm-field">
+                            <label for="name">First & Last Name</label>
+                            <input type="name" name="name" id="name" placeholder="John Doe" required />
+                        </div>
+                        <div class="frm-field">
+                            <label for="email">Email</label>
+                            <input type="email" name="email" id="email" placeholder="fake@example.com" required />
+                        </div>
+                        <div class="frm-field">
+                            <label for="phone">Phone</label>
+                            <input type="phone" name="phone" id="phone" placeholder="(555) 123-4567" required />
+                        </div>
+                    </div>
+                    <!--Order Details-->
+                    <div class="frm-row">
+                        <div class="frm-field">
+                            <label for="pastry">Type of Pastry</label>
+                            <select id="pastry" name="pastry" required>
+                                <option value="" disabled selected>Select one</option>
+                                <option value="strawberry-shortcake">Strawberry Shortcake</option>
+                                <option value="butter-croissant">Butter Croissant</option>
+                                <option value="cinnamon-apple-danish">Cinnamon Apple Danish</option>
+                                <option value="matcha-latte">Matcha Latte</option>
+                                <option value="pumpkin-cold-brew">Pumpkin Cold Brew</option>
+                                <option value="season-special">Season Special</option>
+                            </select>
+                        </div>
+                        <div class="frm-field">
+                            <label for="quantity">Quantity</label>
+                            <input id="quantity" name="quantity" type="number" min="1" step="1" placeholder="1"
+                                required />
+                        </div>
+                        <div class="frm-field">
+                            <label for="date">Pickup/Delivery</label>
+                            <input type="date" name="date" id="date" required />
+                        </div>
+                        <div class="frm-field">
+                            <label for="time">Time Preferred</label>
+                            <input type="time" name="time" id="time" />
+                        </div>
+                    </div>
+                    <!--Notes-->
+                    <div class="frm-row">
+                        <div class="frm-field">
+                            <label for="notes">Special Requests</label>
+                            <textarea id="notes" name="notes" rows="4"
+                                placeholder="Allergies, Medical Conditions, Flavor Changes, etc."></textarea>
+                        </div>
+                        <div class="frm-actions">
+                            <button type="submit">Request Quote</button>
+                            <a class="frm-menu-relink" href="menu.html">Back to Main Menu</a>
+                        </div>
+                    </div>
+                </form>
+            </section>
+        </section>
+    </main>
+    <!--Footer-->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <section class="about-footer">
+                <h3 class="footer-title">Visit Us</h3>
+                <address>
+                    2595 Baker Street, Sweetville Plaza, Brooklyn NY <br>
+                    Open daily 7am-7pm
+                </address>
+                <p>
+                    <a class="footer-sublink" href="tel:+15556667777">Call Us</a><br>
+                    <a class="footer-sublink" href="mailto:welcome@tobispastry.com">welcome@tobispastry.com</a>
+                </p>
+            </section>
+            <!--Newsletter form for updates -->
+            <section class="footer-newsletter">
+                <h3 id="newsletter-header" class="footer-title">Join our Newsletter for updates</h3>
+                <form class="newsletter-frm" action="#" method="post">
+                    <label for="newsletter-email">Email address</label>
+                    <input type="email" name="email" id="newsletter-email" placeholder="fake@example.com" required />
+                    <button type="submit">Subscribe</button>
+                </form>
+            </section>
+            <section class="footer-links">
+                <h3 class="footer-title">Quick links</h3>
+                <ul class="footer-nav">
+                    <li><a class="footer-sublink" href="index.html">Home</a></li>
+                    <li><a class="footer-sublink" href="menu.html">Menu</a></li>
+                    <li><a class="footer-sublink" href="order.html">Order/Contact</a></li>
+                    <li><a class="footer-sublink" href="#top">Back to Top</a></li>
+                </ul>
+            </section>
+        </div>
+        <div class="footer-bottom-container">
+            <p>&copy; 2025 Tobi's Pastry Store. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

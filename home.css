@@ -1,0 +1,39 @@
+.main-cta {
+    display: inline-block;
+}
+
+.cta {
+    margin-right: 10px;
+}
+
+.cta-link, .card-link {
+    text-decoration: none;
+    color: black;
+    gap: 20px;
+}
+
+.card-box {
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+img {
+    height: 100px;
+    width: 100px;
+}
+
+.card-body {
+    width: 200px;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px black;
+    padding-left: 10px;
+}
+
+.card-body p,
+.card-body h3 {
+    margin: 8px;
+}
